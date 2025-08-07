@@ -1,0 +1,106 @@
+15:09:58.602 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+15:10:18.020 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** testValidRegistration completed successfully ****
+15:10:28.839 [main] INFO  TESTCLASSES.LOGINTEST - **** Starting login test ****
+15:10:31.137 [main] INFO  TESTCLASSES.LOGINTEST - Validating login by checking page title...
+15:10:32.673 [main] INFO  TESTCLASSES.LOGINTEST - **** Login test completed successfully ****
+15:10:40.717 [main] INFO  TESTCLASSES.CART_TEST - ***** Starting testCheckoutAndCartText *****
+15:10:45.714 [main] INFO  TESTCLASSES.CART_TEST - Verifying cart page contains 'shopping-cart summary'
+15:10:45.717 [main] INFO  TESTCLASSES.CART_TEST - ***** testCheckoutAndCartText completed successfully *****
+15:10:54.734 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** Starting Data-Driven Registration Test *****
+15:13:29.987 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+15:13:48.841 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** testValidRegistration completed successfully ****
+15:13:59.626 [main] INFO  TESTCLASSES.LOGINTEST - **** Starting login test ****
+15:14:03.267 [main] INFO  TESTCLASSES.LOGINTEST - Validating login by checking page title...
+15:14:03.295 [main] INFO  TESTCLASSES.LOGINTEST - **** Login test completed successfully ****
+15:14:12.143 [main] INFO  TESTCLASSES.CART_TEST - ***** Starting testCheckoutAndCartText *****
+15:14:17.061 [main] INFO  TESTCLASSES.CART_TEST - Verifying cart page contains 'shopping-cart summary'
+15:14:17.061 [main] INFO  TESTCLASSES.CART_TEST - ***** testCheckoutAndCartText completed successfully *****
+15:14:26.468 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** Starting Data-Driven Registration Test *****
+15:17:01.171 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+15:17:21.758 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** testValidRegistration completed successfully ****
+15:17:34.456 [main] INFO  TESTCLASSES.LOGINTEST - **** Starting login test ****
+15:17:40.380 [main] INFO  TESTCLASSES.LOGINTEST - Validating login by checking page title...
+15:17:40.433 [main] INFO  TESTCLASSES.LOGINTEST - **** Login test completed successfully ****
+15:17:49.721 [main] INFO  TESTCLASSES.CART_TEST - ***** Starting testCheckoutAndCartText *****
+15:17:54.667 [main] INFO  TESTCLASSES.CART_TEST - Verifying cart page contains 'shopping-cart summary'
+15:17:54.674 [main] INFO  TESTCLASSES.CART_TEST - ***** testCheckoutAndCartText completed successfully *****
+15:18:06.406 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** Starting Data-Driven Registration Test *****
+15:19:54.433 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** Starting Data-Driven Registration Test *****
+15:23:31.288 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** Starting Data-Driven Registration Test *****
+15:23:47.003 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: uIeDm@gmail.com
+15:24:00.147 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: SiwYq@gmail.com
+15:24:13.682 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: yczWR@gmail.com
+15:24:13.682 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** All Excel registrations processed *****
+15:45:35.516 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+15:45:53.475 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** testValidRegistration completed successfully ****
+15:46:03.002 [main] INFO  TESTCLASSES.LOGINTEST - **** Starting login test ****
+15:46:07.065 [main] INFO  TESTCLASSES.LOGINTEST - Validating login by checking page title...
+15:46:07.103 [main] INFO  TESTCLASSES.LOGINTEST - **** Login test completed successfully ****
+15:46:17.499 [main] INFO  TESTCLASSES.CART_TEST - ***** Starting testCheckoutAndCartText *****
+15:46:22.303 [main] INFO  TESTCLASSES.CART_TEST - Verifying cart page contains 'shopping-cart summary'
+16:21:07.711 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+16:21:27.562 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** testValidRegistration completed successfully ****
+16:21:38.402 [main] INFO  TESTCLASSES.LOGINTEST - **** Starting login test ****
+16:21:40.735 [main] INFO  TESTCLASSES.LOGINTEST - Validating login by checking page title...
+16:21:58.518 [main] INFO  TESTCLASSES.CART_TEST - ***** Starting testCheckoutAndCartText *****
+16:22:04.026 [main] INFO  TESTCLASSES.CART_TEST - Verifying cart page contains 'shopping-cart summary'
+16:22:15.895 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** Starting Data-Driven Registration Test *****
+16:22:32.283 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: yvaMH@gmail.com
+16:22:45.553 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: tDioZ@gmail.com
+16:22:59.428 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: HyKdN@gmail.com
+16:22:59.428 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** All Excel registrations processed *****
+16:58:54.800 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+16:59:14.345 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** testValidRegistration completed successfully ****
+17:05:13.939 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+17:05:34.418 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** testValidRegistration completed successfully ****
+17:05:44.151 [main] INFO  TESTCLASSES.LOGINTEST - **** Starting login test ****
+17:05:48.260 [main] INFO  TESTCLASSES.LOGINTEST - Validating login by checking page title...
+17:05:48.301 [main] INFO  TESTCLASSES.LOGINTEST - **** Login test completed successfully ****
+17:05:58.064 [main] INFO  TESTCLASSES.CART_TEST - ***** Starting testCheckoutAndCartText *****
+17:06:03.958 [main] INFO  TESTCLASSES.CART_TEST - Verifying cart page contains 'shopping-cart summary'
+17:06:03.965 [main] INFO  TESTCLASSES.CART_TEST - ***** testCheckoutAndCartText completed successfully *****
+17:06:13.865 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** Starting Data-Driven Registration Test *****
+17:06:30.255 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: LBrEA@gmail.com
+17:06:44.784 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: SEQpN@gmail.com
+17:07:00.010 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: qnQgQ@gmail.com
+17:07:00.019 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** All Excel registrations processed *****
+17:32:10.086 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+17:32:29.460 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** testValidRegistration completed successfully ****
+17:32:38.034 [main] INFO  TESTCLASSES.LOGINTEST - **** Starting login test ****
+17:32:42.473 [main] INFO  TESTCLASSES.LOGINTEST - Validating login by checking page title...
+17:32:42.513 [main] INFO  TESTCLASSES.LOGINTEST - **** Login test completed successfully ****
+17:32:55.758 [main] INFO  TESTCLASSES.CART_TEST - ***** Starting testCheckoutAndCartText *****
+17:33:01.126 [main] INFO  TESTCLASSES.CART_TEST - Verifying cart page contains 'shopping-cart summary'
+17:33:01.126 [main] INFO  TESTCLASSES.CART_TEST - ***** testCheckoutAndCartText completed successfully *****
+17:33:14.103 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** Starting Data-Driven Registration Test *****
+17:33:30.944 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: DjUOY@gmail.com
+17:33:44.288 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: ZyLYr@gmail.com
+17:33:56.594 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: rRowN@gmail.com
+17:33:56.594 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** All Excel registrations processed *****
+17:37:38.893 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+17:37:56.845 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** testValidRegistration completed successfully ****
+17:38:07.075 [main] INFO  TESTCLASSES.LOGINTEST - **** Starting login test ****
+17:38:10.759 [main] INFO  TESTCLASSES.LOGINTEST - Validating login by checking page title...
+17:38:10.784 [main] INFO  TESTCLASSES.LOGINTEST - **** Login test completed successfully ****
+17:38:18.769 [main] INFO  TESTCLASSES.CART_TEST - ***** Starting testCheckoutAndCartText *****
+17:38:23.546 [main] INFO  TESTCLASSES.CART_TEST - Verifying cart page contains 'shopping-cart summary'
+17:38:23.550 [main] INFO  TESTCLASSES.CART_TEST - ***** testCheckoutAndCartText completed successfully *****
+17:38:32.038 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** Starting Data-Driven Registration Test *****
+17:38:47.855 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: CrkuR@gmail.com
+17:39:00.905 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: xdFnh@gmail.com
+17:39:13.781 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: EEdqw@gmail.com
+17:39:13.781 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** All Excel registrations processed *****
+11:15:17.071 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+11:52:40.987 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** Starting testValidRegistration ****
+11:52:59.549 [main] INFO  TESTCLASSES.REGISTERATIONTEST - **** testValidRegistration completed successfully ****
+11:53:09.226 [main] INFO  TESTCLASSES.LOGINTEST - **** Starting login test ****
+11:53:13.566 [main] INFO  TESTCLASSES.LOGINTEST - Validating login by checking page title...
+11:53:13.606 [main] INFO  TESTCLASSES.LOGINTEST - **** Login test completed successfully ****
+11:53:21.997 [main] INFO  TESTCLASSES.CART_TEST - ***** Starting testCheckoutAndCartText *****
+11:53:26.686 [main] INFO  TESTCLASSES.CART_TEST - Verifying cart page contains 'shopping-cart summary'
+11:53:26.700 [main] INFO  TESTCLASSES.CART_TEST - ***** testCheckoutAndCartText completed successfully *****
+11:53:35.518 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** Starting Data-Driven Registration Test *****
+11:53:50.189 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: qlTPc@gmail.com
+11:54:02.614 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: PKPfW@gmail.com
+11:54:15.334 [main] INFO  TESTCLASSES.REGISTERATIONDDT - Registration completed for: IONPM@gmail.com
+11:54:15.334 [main] INFO  TESTCLASSES.REGISTERATIONDDT - ***** All Excel registrations processed *****

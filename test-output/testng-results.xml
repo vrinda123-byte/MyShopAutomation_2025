@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-06T17:05:02 GMT-07:00" name="Suite" finished-at="2025-08-06T17:07:00 GMT-07:00" duration-ms="118039">
+    <groups>
+    </groups>
+    <test started-at="2025-08-06T17:05:02 GMT-07:00" name="Chrome_Test1" finished-at="2025-08-06T17:07:00 GMT-07:00" duration-ms="118039">
+      <class name="TESTCLASSES.REGISTERATIONTEST">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TESTCLASSES.REGISTERATIONTEST@64a40280]" started-at="2025-08-06T17:05:02 GMT-07:00" name="setup" finished-at="2025-08-06T17:05:13 GMT-07:00" duration-ms="11012" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testValidRegistration()[pri:1, instance:TESTCLASSES.REGISTERATIONTEST@64a40280]" started-at="2025-08-06T17:05:13 GMT-07:00" name="testValidRegistration" finished-at="2025-08-06T17:05:34 GMT-07:00" duration-ms="20524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidRegistration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TESTCLASSES.REGISTERATIONTEST@64a40280]" started-at="2025-08-06T17:05:34 GMT-07:00" name="teardown" finished-at="2025-08-06T17:05:34 GMT-07:00" duration-ms="533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- TESTCLASSES.REGISTERATIONTEST -->
+      <class name="TESTCLASSES.CART_TEST">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TESTCLASSES.CART_TEST@5ce8d869]" started-at="2025-08-06T17:05:48 GMT-07:00" name="setup" finished-at="2025-08-06T17:05:58 GMT-07:00" duration-ms="9384" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCheckoutAndCartText()[pri:1, instance:TESTCLASSES.CART_TEST@5ce8d869]" started-at="2025-08-06T17:05:58 GMT-07:00" name="testCheckoutAndCartText" finished-at="2025-08-06T17:06:03 GMT-07:00" duration-ms="5908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutAndCartText -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TESTCLASSES.CART_TEST@5ce8d869]" started-at="2025-08-06T17:06:03 GMT-07:00" name="teardown" finished-at="2025-08-06T17:06:04 GMT-07:00" duration-ms="483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- TESTCLASSES.CART_TEST -->
+      <class name="TESTCLASSES.LOGINTEST">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TESTCLASSES.LOGINTEST@466276d8]" started-at="2025-08-06T17:05:34 GMT-07:00" name="setup" finished-at="2025-08-06T17:05:44 GMT-07:00" duration-ms="9151" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="login()[pri:3, instance:TESTCLASSES.LOGINTEST@466276d8]" started-at="2025-08-06T17:05:44 GMT-07:00" name="login" finished-at="2025-08-06T17:05:48 GMT-07:00" duration-ms="4156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TESTCLASSES.LOGINTEST@466276d8]" started-at="2025-08-06T17:05:48 GMT-07:00" name="teardown" finished-at="2025-08-06T17:05:48 GMT-07:00" duration-ms="366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- TESTCLASSES.LOGINTEST -->
+      <class name="TESTCLASSES.REGISTERATIONDDT">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TESTCLASSES.REGISTERATIONDDT@27eedb64]" started-at="2025-08-06T17:06:04 GMT-07:00" name="setup" finished-at="2025-08-06T17:06:13 GMT-07:00" duration-ms="9403" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="registrationUsingExcel()[pri:0, instance:TESTCLASSES.REGISTERATIONDDT@27eedb64]" started-at="2025-08-06T17:06:13 GMT-07:00" name="registrationUsingExcel" finished-at="2025-08-06T17:07:00 GMT-07:00" duration-ms="46161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registrationUsingExcel -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TESTCLASSES.REGISTERATIONDDT@27eedb64]" started-at="2025-08-06T17:07:00 GMT-07:00" name="teardown" finished-at="2025-08-06T17:07:00 GMT-07:00" duration-ms="433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- TESTCLASSES.REGISTERATIONDDT -->
+    </test> <!-- Chrome_Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>
